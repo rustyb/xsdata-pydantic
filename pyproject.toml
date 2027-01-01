@@ -60,7 +60,7 @@ docs = [
     "markdown-exec[ansi]",
     "pymdownx-superfence-filter-lines",
 ]
-lxml = ["lxml>=4.4.1"]
+lxml = ["lxml>=6.2.1"]
 soap = ["requests"]
 test = [
     "codecov",
